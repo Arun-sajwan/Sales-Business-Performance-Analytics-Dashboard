@@ -1,0 +1,17 @@
+metric,value
+total_dataset_rows,10194.0
+unique_orders,5111.0
+negative_profit_rows,1901.0
+negative_sales_rows,0.0
+nonpositive_quantity_rows,0.0
+zero_profit_rows,65.0
+zero_discount_rows,4925.0
+discount_above_50_percent_rows,874.0
+sales_95th_percentile_threshold,943.5351000000007
+high_sales_negative_profit_rows,89.0
+unusual_transaction_rows,3469.0
+unusual_transaction_percentage,34.02982146360604
+sales_iqr_outlier_rows,1183.0
+quantity_iqr_outlier_rows,175.0
+discount_iqr_outlier_rows,874.0
+profit_iqr_outlier_rows,1913.0
