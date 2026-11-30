@@ -3,7 +3,7 @@ import pandas as pd
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-SOURCE_PATH = PROJECT_ROOT / "data/raw/sample_-_superstore.xls"
+SOURCE_PATH = PROJECT_ROOT / "data/raw/sample_-_superstore_day1.xls"
 OUTPUT_PATH = PROJECT_ROOT / "data/processed/cleaned_superstore.csv"
 
 DATE_COLUMNS = ["Order Date", "Ship Date"]
