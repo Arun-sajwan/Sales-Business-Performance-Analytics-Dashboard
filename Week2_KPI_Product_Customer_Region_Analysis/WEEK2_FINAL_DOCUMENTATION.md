@@ -4,10 +4,10 @@
 
 This report summarizes the Week 2 work completed for the **Sales & Business Performance Analytics Dashboard** project. Week 2 calculates and validates core sales KPIs and analyzes performance across products, categories, customers, regions, discounts, orders, and shipping.
 
-The analysis is based on the processed, order-item-level Superstore dataset:
+The analysis is based on the processed, order-item-level Superstore datasets:
 
-- `data/processed/cleaned_superstore.csv`
-- `data/processed/standardized_superstore.csv`
+- [cleaned_superstore.csv](../data/processed/cleaned_superstore.csv)
+- [standardized_superstore.csv](../data/processed/standardized_superstore.csv)
 
 The cleaned dataset contains 10,194 order-item records, 5,111 distinct orders, and 804 distinct customers. One row represents a product line within an order; it does not represent a complete order.
 
@@ -74,7 +74,7 @@ The negative-profit records are legitimate business observations, not automatic 
 - Calculate AOV from aggregated Sales divided by distinct valid Order IDs.
 - Retain negative profits and other valid loss-making transactions unless a specific return or period filter excludes them.
 
-The reusable calculation script is [calculate_week2_kpis.py](scripts/calculate_week2_kpis.py). It reads the cleaned dataset, calculates the KPI and dimension tables, exports them to `kpi_tables/week2_kpi_results.xlsx`, and checks the overall Sales, Profit, and distinct-order totals against the verified baseline.
+The reusable calculation script is [calculate_week2_kpis.py](scripts/calculate_week2_kpis.py). It reads the [cleaned dataset](../data/processed/cleaned_superstore.csv), calculates the KPI and dimension tables, exports them to [week2_kpi_results.xlsx](kpi_tables/week2_kpi_results.xlsx), and checks the overall Sales, Profit, and distinct-order totals against the verified baseline.
 
 ## 5. Order and Quantity Findings
 
@@ -183,7 +183,7 @@ Consumer contributes the largest Sales, Profit, and order volume. Home Office ha
 
 ## 10. Customer and Return Findings
 
-The dataset contains 804 distinct customers and 296 returned orders are recorded in the original Returns sheet.
+The dataset contains 804 distinct customers and 296 returned orders are recorded in the Returns sheet of the original [Superstore source workbook](../data/raw/sample_-_superstore_day1.xls).
 
 | Metric | Result |
 |---|---:|
