@@ -38,7 +38,7 @@ def clean_dataset(source_path: Path) -> pd.DataFrame:
     text_columns = [
         column
         for column in cleaned.select_dtypes(
-            include=["object", "str", "string"]
+            include=["object", "string"]
         ).columns
         if column != POSTAL_COLUMN
     ]
