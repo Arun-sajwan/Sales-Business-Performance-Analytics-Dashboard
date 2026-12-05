@@ -1,0 +1,2 @@
+as_of_date,source_first_order_date,source_last_order_date,source_rows,included_rows,excluded_future_rows,excluded_future_sales,excluded_future_profit,included_orders,included_sales,included_profit
+2026-12-05,2023-01-03,2026-12-30,10194,9842,352,64239.2928,7265.958199999998,4935,2262295.0615,285030.85639999993

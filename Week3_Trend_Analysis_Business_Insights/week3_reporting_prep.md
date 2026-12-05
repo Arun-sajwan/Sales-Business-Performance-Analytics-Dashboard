@@ -43,8 +43,8 @@ The `reporting_tables.xlsx` workbook contains KPI, monthly, annual, category, su
 ## Missing results and inconsistencies
 
 1. The presentation workbook ends 2023-2025 annual coverage on 30 December, while the processed dataset includes 31 December records. 31 December differences must be disclosed or excluded consistently.
-2. The source contains 524 order-item rows dated after 26 November 2026, representing 260 orders, $100,843.40 in sales and $9,745.35 in profit. Confirm whether they are valid future/planned records.
-3. Annual, regional, and segment growth can be provisional because they may compare unlike date ranges.
+2. For the Week 3 analysis, the reporting cutoff is 5 December 2026. The 352 rows dated after this cutoff (176 orders, $64,239.29 sales and $7,265.96 profit) are excluded from observed-period reporting.
+3. Partial periods must use an identical date range for comparison. The Week 3 trend script compares monthly, quarterly, and year-to-date results against the same calendar dates in the prior year.
 4. A clean, reporting-ready customer analysis is included, but customer concentration should use the original customer grain and a selected reporting period.
 
 ## Reconciliation
@@ -57,4 +57,4 @@ The `reporting_tables.xlsx` workbook contains KPI, monthly, annual, category, su
 
 ## Week 3 handoff
 
-Use the transaction-level dataset and the KPI formulas in the reconciliation table. Apply matching date ranges and an explicit future-date policy before publishing monthly, quarterly, regional, category, or segment growth.
+Use the transaction-level dataset and the KPI formulas in the reconciliation table. Week 3 uses an inclusive 2026-12-05 cutoff, matching prior-year date ranges, and clearly marked partial periods. Confirm any later reporting cutoff before refreshing results.
