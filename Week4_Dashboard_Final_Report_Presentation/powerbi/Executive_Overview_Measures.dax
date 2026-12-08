@@ -1,0 +1,26 @@
+Total Sales =
+SUM ( Sales[Sales] )
+
+Total Profit =
+SUM ( Sales[Profit] )
+
+Order Volume =
+DISTINCTCOUNT ( Sales[Order ID] )
+
+Average Order Value =
+DIVIDE ( [Total Sales], [Order Volume] )
+
+Profit Margin =
+DIVIDE ( [Total Profit], [Total Sales] )
+
+Revenue Previous Year =
+CALCULATE (
+    [Total Sales],
+    SAMEPERIODLASTYEAR ( 'Date'[Date] )
+)
+
+Revenue Growth =
+DIVIDE (
+    [Total Sales] - [Revenue Previous Year],
+    [Revenue Previous Year]
+)
