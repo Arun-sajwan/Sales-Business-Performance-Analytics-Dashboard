@@ -1,0 +1,10 @@
+Date =
+ADDCOLUMNS (
+    CALENDAR ( MIN ( Sales[Order Date] ), MAX ( Sales[Order Date] ) ),
+    "Year", YEAR ( [Date] ),
+    "Quarter", "Q" & FORMAT ( [Date], "Q" ),
+    "Month", FORMAT ( [Date], "MMM" ),
+    "Month Number", MONTH ( [Date] ),
+    "Year Month", FORMAT ( [Date], "YYYY-MM" ),
+    "Year Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+)
