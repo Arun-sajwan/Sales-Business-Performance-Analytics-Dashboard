@@ -50,6 +50,18 @@ The project will produce an interactive Sales and Business Analytics Dashboard t
 - **Week 3 — Trend Analysis & Business Insights:** analyze time-based patterns, investigate changes, document findings, and develop evidence-based recommendations.
 - **Week 4 — Dashboard, Final Report & Presentation:** build and validate an interactive Power BI/Tableau dashboard and prepare the final report and presentation.
 
+## Week 4 final deliverables
+
+The final reporting snapshot uses cleaned transaction data through **December 7, 2026**. December is partial, and year-over-year comparisons use matching calendar dates.
+
+- [Power BI dashboard (.pbix)](Week4_Dashboard_Final_Report_Presentation/powerbi/sales_business_performance_dashboard.pbix), copied from the retained [powerBi Dashboard.pbix](Week4_Dashboard_Final_Report_Presentation/powerbi/powerBi%20Dashboard.pbix), and the [interactive HTML preview](Week4_Dashboard_Final_Report_Presentation/dashboard_exports/sales_business_performance_executive_overview.html). The HTML dashboard supports date, region, category, customer-segment, and ship-mode filters.
+- [Final analytical report (PDF)](Week4_Dashboard_Final_Report_Presentation/final_report/final_analytical_report.pdf)
+- [Final project presentation (PowerPoint)](Week4_Dashboard_Final_Report_Presentation/presentation/project_final_presentation.pptx)
+- [Week 4 delivery documentation](Week4_Dashboard_Final_Report_Presentation/documentation/WEEK4_FINAL_DOCUMENTATION.md)
+- [Power BI setup and validation notes](Week4_Dashboard_Final_Report_Presentation/powerbi/POWER_BI_EXECUTIVE_OVERVIEW.md)
+
+The HTML dashboard snapshot was reconciled to `data/processed/cleaned_superstore.csv` through the stated cutoff. The report and presentation are included as final packaged outputs; no Week 4-specific generator script is included. See the [Week 4 delivery documentation](Week4_Dashboard_Final_Report_Presentation/documentation/WEEK4_FINAL_DOCUMENTATION.md) for KPI methods, limitations, and Power BI validation status.
+
 ## Data folders
 
 - `data/raw/` — original, unchanged source files.

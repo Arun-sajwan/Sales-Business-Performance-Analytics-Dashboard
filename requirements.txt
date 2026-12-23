@@ -1,1 +1,8 @@
-pandas\nnumpy\nmatplotlib\nseaborn\nopenpyxl\njupyter\n
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+jupyter
+reportlab
+python-pptx

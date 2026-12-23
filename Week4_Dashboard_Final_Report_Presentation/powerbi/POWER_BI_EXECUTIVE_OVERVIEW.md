@@ -2,15 +2,13 @@
 
 The interactive preview is available at [sales_business_performance_executive_overview.html](../dashboard_exports/sales_business_performance_executive_overview.html). It is generated from the transaction-level cleaned CSV and can be opened locally in a modern browser.
 
-## Rebuild the preview
+The final Power BI deliverable is [sales_business_performance_dashboard.pbix](sales_business_performance_dashboard.pbix), copied from the retained [powerBi Dashboard.pbix](powerBi%20Dashboard.pbix). It contains one Overview page and 12 visual definitions. Its archive integrity was checked, but the workbook was not opened or refreshed in Power BI Desktop in this environment.
 
-From the repository root, run:
+## Final report and presentation
 
-```powershell
-python Week4_Dashboard_Final_Report_Presentation\powerbi\build_executive_overview.py
-```
+[Final analytical report (PDF)](../final_report/final_analytical_report.pdf) and [project presentation (PowerPoint)](../presentation/project_final_presentation.pptx) use the same reporting snapshot as the dashboard: Order Dates through December 7, 2026.
 
-The generator reads `data\processed\cleaned_superstore.csv`, excludes dates after December 7, 2026, validates the necessary fields, omits customer names/IDs from the exported dashboard data, and writes a self-contained HTML dashboard.
+The [final analytical report](../final_report/final_analytical_report.pdf) and [project presentation](../presentation/project_final_presentation.pptx) use the same reporting snapshot. The HTML dashboard is a saved interactive artifact and does not depend on a live data connection. Dashboard totals were reconciled to the cleaned CSV; Power BI Desktop rendering and refresh validation remain outstanding. No Week 4-specific report/deck generator is included in the current repository.
 
 ## Recreate the page in Power BI Desktop
 
@@ -25,4 +23,4 @@ The generator reads `data\processed\cleaned_superstore.csv`, excludes dates afte
 
 The source dataset does not contain a sales-channel field. Use Ship Mode as the available shipping filter; do not label it as a sales channel.
 
-The HTML preview is interactive, but is not a native `.pbix`. Power BI Desktop is required to assemble and save the native report.
+The dashboard uses the available Ship Mode field rather than an unavailable sales-channel field. December 2026 is partial through December 7; comparisons in the report use matching prior-year dates.
